@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AgroOrbitLink.API/AgroOrbitLink.API.csproj" />
+  <Project Path="AgroOrbitLink.Domain/AgroOrbitLink.Domain.csproj" />
+  <Project Path="AgroOrbitLink.Infrastructure/AgroOrbitLink.Infrastructure.csproj" />
+</Solution>
